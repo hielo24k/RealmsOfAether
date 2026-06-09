@@ -1,0 +1,176 @@
+{
+  "game": "RealmsOfAether",
+  "generated": "2026-06-07T19:44:26.888Z",
+  "categories": {
+    "allies": [
+      {
+        "id": "kara_guardiana",
+        "file": "kara_guardiana.png",
+        "path": "assets/sprites/allies/kara_guardiana.png",
+        "category": "allies",
+        "type": "ally",
+        "displayName": "Kara Guardiana"
+      },
+      {
+        "id": "theron_mistico",
+        "file": "theron_mistico.png",
+        "path": "assets/sprites/allies/theron_mistico.png",
+        "category": "allies",
+        "type": "ally",
+        "displayName": "Theron Mistico"
+      }
+    ],
+    "bosses": [
+      {
+        "id": "arxon_dragon",
+        "file": "arxon_dragon.png",
+        "path": "assets/sprites/bosses/arxon_dragon.png",
+        "category": "bosses",
+        "type": "boss",
+        "displayName": "Arxon Dragon"
+      },
+      {
+        "id": "valdrek_corrompido",
+        "file": "valdrek_corrompido.png",
+        "path": "assets/sprites/bosses/valdrek_corrompido.png",
+        "category": "bosses",
+        "type": "boss",
+        "displayName": "Valdrek Corrompido"
+      },
+      {
+        "id": "voz_del_vacio",
+        "file": "voz_del_vacio.png",
+        "path": "assets/sprites/bosses/voz_del_vacio.png",
+        "category": "bosses",
+        "type": "boss",
+        "displayName": "Voz Del Vacio"
+      }
+    ],
+    "enemies": [
+      {
+        "id": "arana_cristal",
+        "file": "arana_cristal.png",
+        "path": "assets/sprites/enemies/arana_cristal.png",
+        "category": "enemies",
+        "type": "enemy",
+        "displayName": "Arana Cristal"
+      },
+      {
+        "id": "centinela_piedra",
+        "file": "centinela_piedra.png",
+        "path": "assets/sprites/enemies/centinela_piedra.png",
+        "category": "enemies",
+        "type": "enemy",
+        "displayName": "Centinela Piedra"
+      },
+      {
+        "id": "espectro_vacio",
+        "file": "espectro_vacio.png",
+        "path": "assets/sprites/enemies/espectro_vacio.png",
+        "category": "enemies",
+        "type": "enemy",
+        "displayName": "Espectro Vacio"
+      },
+      {
+        "id": "esqueleto_guerrero",
+        "file": "esqueleto_guerrero.png",
+        "path": "assets/sprites/enemies/esqueleto_guerrero.png",
+        "category": "enemies",
+        "type": "enemy",
+        "displayName": "Esqueleto Guerrero"
+      },
+      {
+        "id": "lobo_sombras",
+        "file": "lobo_sombras.png",
+        "path": "assets/sprites/enemies/lobo_sombras.png",
+        "category": "enemies",
+        "type": "enemy",
+        "displayName": "Lobo Sombras"
+      },
+      {
+        "id": "slime_oscuro",
+        "file": "slime_oscuro.png",
+        "path": "assets/sprites/enemies/slime_oscuro.png",
+        "category": "enemies",
+        "type": "enemy",
+        "displayName": "Slime Oscuro"
+      }
+    ],
+    "npcs": [
+      {
+        "id": "aldric_anciano",
+        "file": "aldric_anciano.png",
+        "path": "assets/sprites/npcs/aldric_anciano.png",
+        "category": "npcs",
+        "type": "quest_giver",
+        "displayName": "Aldric Anciano"
+      },
+      {
+        "id": "lyra_herrera",
+        "file": "lyra_herrera.png",
+        "path": "assets/sprites/npcs/lyra_herrera.png",
+        "category": "npcs",
+        "type": "quest_giver",
+        "displayName": "Lyra Herrera"
+      },
+      {
+        "id": "mira_nina",
+        "file": "mira_nina.png",
+        "path": "assets/sprites/npcs/mira_nina.png",
+        "category": "npcs",
+        "type": "civilian",
+        "displayName": "Mira Nina"
+      },
+      {
+        "id": "soren_herido",
+        "file": "soren_herido.png",
+        "path": "assets/sprites/npcs/soren_herido.png",
+        "category": "npcs",
+        "type": "civilian",
+        "displayName": "Soren Herido"
+      }
+    ],
+    "players": [
+      {
+        "id": "drakari_sombrio",
+        "file": "drakari_sombrio.png",
+        "path": "assets/sprites/players/drakari_sombrio.png",
+        "category": "players",
+        "type": "playable",
+        "displayName": "Drakari Sombrio"
+      },
+      {
+        "id": "eldari_hechicero",
+        "file": "eldari_hechicero.png",
+        "path": "assets/sprites/players/eldari_hechicero.png",
+        "category": "players",
+        "type": "playable",
+        "displayName": "Eldari Hechicero"
+      },
+      {
+        "id": "ferrano_guardian",
+        "file": "ferrano_guardian.png",
+        "path": "assets/sprites/players/ferrano_guardian.png",
+        "category": "players",
+        "type": "playable",
+        "displayName": "Ferrano Guardian"
+      },
+      {
+        "id": "humano_guerrero",
+        "file": "humano_guerrero.png",
+        "path": "assets/sprites/players/humano_guerrero.png",
+        "category": "players",
+        "type": "playable",
+        "displayName": "Humano Guerrero"
+      },
+      {
+        "id": "sylvan_explorador",
+        "file": "sylvan_explorador.png",
+        "path": "assets/sprites/players/sylvan_explorador.png",
+        "category": "players",
+        "type": "playable",
+        "displayName": "Sylvan Explorador"
+      }
+    ]
+  }
+}
